@@ -1,0 +1,13 @@
+# ============================================================
+#  requirements.txt — ATM Management System dependencies
+#
+#  Install with:
+#      pip install -r requirements.txt
+# ============================================================
+
+# GUI framework — modern dark-themed Tkinter wrapper
+customtkinter>=5.2.0
+
+# All other dependencies are Python standard library:
+#   sqlite3, hashlib, logging, os, re, time, random, string,
+#   shutil, dataclasses, typing, tkinter

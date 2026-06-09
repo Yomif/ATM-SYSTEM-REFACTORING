@@ -1,0 +1,115 @@
+2026-06-07 20:59:10,333 | INFO     | Database schema initialised.
+2026-06-07 20:59:10,422 | INFO     | Default admin account created.
+2026-06-07 21:01:51,624 | INFO     | Database schema initialised.
+2026-06-07 21:02:32,033 | INFO     | Database schema initialised.
+2026-06-07 21:03:19,362 | INFO     | Admin 'admin' logged in.
+2026-06-07 21:08:02,006 | INFO     | Database schema initialised.
+2026-06-07 21:11:22,569 | INFO     | Database schema initialised.
+2026-06-07 21:14:42,534 | INFO     | Database schema initialised.
+2026-06-07 21:19:45,795 | INFO     | Database schema initialised.
+2026-06-07 21:26:42,413 | INFO     | Database schema initialised.
+2026-06-07 21:28:37,101 | INFO     | User created: proflonge@67 (id=2)
+2026-06-07 21:31:30,687 | INFO     | Database schema initialised.
+2026-06-07 21:32:32,794 | INFO     | Admin 'admin' logged in.
+2026-06-07 21:32:49,886 | INFO     | Database schema initialised.
+2026-06-07 21:33:36,545 | INFO     | Database schema initialised.
+2026-06-07 21:35:11,395 | INFO     | User created: Proflonge@67 (id=3)
+2026-06-07 21:35:42,701 | INFO     | User 'Proflonge@67' logged in.
+2026-06-07 21:52:32,926 | INFO     | Database schema initialised.
+2026-06-07 21:53:11,897 | INFO     | User 'Proflonge@67' logged in.
+2026-06-07 21:53:24,997 | INFO     | Account created: 8656046956 (user_id=3)
+2026-06-08 09:56:45,812 | INFO     | Database schema initialised.
+2026-06-08 09:57:28,350 | INFO     | User 'Proflonge@67' logged in.
+2026-06-08 10:04:38,276 | INFO     | Database schema initialised.
+2026-06-08 10:05:07,292 | INFO     | User 'Proflonge@67' logged in.
+2026-06-08 10:11:07,904 | INFO     | Database schema initialised.
+2026-06-08 10:11:51,922 | INFO     | Admin 'admin' logged in.
+2026-06-08 10:12:39,397 | INFO     | Database schema initialised.
+2026-06-08 10:13:12,090 | INFO     | Admin 'admin' logged in.
+2026-06-08 10:16:35,524 | INFO     | Database schema initialised.
+2026-06-08 10:16:52,474 | INFO     | Admin 'admin' logged in.
+2026-06-08 10:28:10,316 | INFO     | Database schema initialised.
+2026-06-08 10:28:38,280 | INFO     | User 'Proflonge@67' logged in.
+2026-06-08 10:52:09,346 | INFO     | Database schema initialised.
+2026-06-08 10:52:41,785 | INFO     | Database schema initialised.
+2026-06-08 10:53:19,839 | INFO     | User 'Proflonge@67' logged in.
+2026-06-08 10:54:42,235 | INFO     | Admin 'admin' logged in.
+2026-06-08 10:56:25,236 | INFO     | Database schema initialised.
+2026-06-08 11:01:26,649 | INFO     | User created: ADEYEM @1968 (id=4)
+2026-06-08 11:01:26,683 | INFO     | Account created: 9128861119 (user_id=4)
+2026-06-08 11:04:30,641 | INFO     | Database schema initialised.
+2026-06-08 14:25:33,971 | INFO     | Database schema initialised.
+2026-06-08 14:26:49,213 | INFO     | Admin 'admin' logged in.
+2026-06-08 14:28:00,483 | INFO     | User 'Proflonge@67' logged in.
+2026-06-08 15:07:54,065 | INFO     | ATM System starting up.
+2026-06-08 15:07:55,202 | INFO     | Database schema initialised.
+2026-06-08 15:11:30,088 | INFO     | Admin 'admin' logged in.
+2026-06-08 15:12:16,368 | INFO     | User 'Proflonge@67' logged in.
+2026-06-08 21:51:10,374 | INFO     | ATM System starting up.
+2026-06-08 21:51:12,107 | INFO     | Database schema initialised.
+2026-06-08 21:51:42,294 | INFO     | User 'Proflonge@67' logged in.
+2026-06-08 21:55:38,629 | INFO     | ATM System shut down.
+2026-06-08 21:56:41,614 | INFO     | ATM System starting up.
+2026-06-08 21:56:41,798 | INFO     | Database schema initialised.
+2026-06-08 21:59:53,168 | INFO     | ATM System shut down.
+2026-06-08 22:02:09,422 | INFO     | ATM System starting up.
+2026-06-08 22:02:10,542 | INFO     | Database schema initialised.
+2026-06-08 22:02:45,413 | INFO     | User 'Proflonge@67' logged in.
+2026-06-08 22:03:56,424 | INFO     | ATM System shut down.
+2026-06-08 22:04:18,119 | INFO     | ATM System starting up.
+2026-06-08 22:04:18,735 | INFO     | Database schema initialised.
+2026-06-08 22:04:42,314 | INFO     | Admin 'admin' logged in.
+2026-06-08 22:05:50,624 | INFO     | Database backed up to C:\Users\Proflonge\PycharmProjects\ ATM SYSTEM REFACTORING\database\backups\atm_backup_20260608_220550.db
+2026-06-08 22:06:08,247 | INFO     | ATM System shut down.
+2026-06-08 22:09:30,951 | INFO     | ATM System starting up.
+2026-06-08 22:09:31,232 | INFO     | Database schema initialised.
+2026-06-08 22:09:55,632 | INFO     | Admin 'admin' logged in.
+2026-06-08 22:11:46,283 | INFO     | Admin 'admin' logged in.
+2026-06-08 22:14:09,958 | INFO     | Password updated for user 'ADEYEM @1968'.
+2026-06-08 22:15:11,051 | INFO     | User 'ADEYEM @1968' logged in.
+2026-06-08 22:20:49,514 | INFO     | ATM System shut down.
+2026-06-08 22:21:02,047 | INFO     | ATM System starting up.
+2026-06-08 22:21:02,288 | INFO     | Database schema initialised.
+2026-06-08 22:21:32,236 | INFO     | User 'Proflonge@67' logged in.
+2026-06-08 22:24:37,647 | INFO     | ATM System shut down.
+2026-06-08 22:25:01,921 | INFO     | ATM System starting up.
+2026-06-08 22:25:03,623 | INFO     | Database schema initialised.
+2026-06-08 22:25:41,924 | INFO     | User 'Proflonge@67' logged in.
+2026-06-08 22:33:52,308 | INFO     | ATM System shut down.
+2026-06-08 22:34:12,047 | INFO     | ATM System starting up.
+2026-06-08 22:34:12,282 | INFO     | Database schema initialised.
+2026-06-08 22:34:34,216 | INFO     | User 'Proflonge@67' logged in.
+2026-06-08 22:40:19,608 | INFO     | Admin 'admin' logged in.
+2026-06-08 22:51:22,679 | INFO     | User 'Proflonge@67' logged in.
+2026-06-08 23:01:01,045 | INFO     | ATM System starting up.
+2026-06-08 23:01:04,645 | INFO     | Database schema initialised.
+2026-06-08 23:01:37,410 | INFO     | User 'Proflonge@67' logged in.
+2026-06-08 23:02:07,021 | INFO     | ATM System shut down.
+2026-06-09 07:01:58,396 | INFO     | ATM System starting up.
+2026-06-09 07:02:02,588 | INFO     | Database schema initialised.
+2026-06-09 07:02:38,935 | INFO     | User 'Proflonge@67' logged in.
+2026-06-09 07:05:10,159 | INFO     | Admin 'admin' logged in.
+2026-06-09 07:06:22,838 | WARNING  | User 'Proflonge@67' locked by admin.
+2026-06-09 07:06:22,896 | INFO     | Admin deactivated account 8656046956 for user 'Proflonge@67'.
+2026-06-09 07:06:22,896 | INFO     | Admin locked user 'Proflonge@67'. Reason: No reason given
+2026-06-09 07:07:44,196 | INFO     | Admin 'admin' logged in.
+2026-06-09 07:07:57,390 | INFO     | User 'Proflonge@67' unlocked by admin.
+2026-06-09 07:07:57,465 | INFO     | Admin reactivated account 8656046956.
+2026-06-09 07:07:57,465 | INFO     | Admin unlocked user 'Proflonge@67'.
+2026-06-09 07:17:13,779 | INFO     | User 'Proflonge@67' logged in.
+2026-06-09 07:20:02,810 | INFO     | ATM System shut down.
+2026-06-09 11:40:06,919 | INFO     | ATM System starting up.
+2026-06-09 11:40:21,636 | INFO     | Database schema initialised.
+2026-06-09 11:48:17,249 | INFO     | User 'Proflonge@67' logged in.
+2026-06-09 12:04:46,178 | INFO     | Admin 'admin' logged in.
+2026-06-09 12:13:54,633 | INFO     | Database backed up to C:\Users\Proflonge\PycharmProjects\ ATM SYSTEM REFACTORING\database\backups\atm_backup_20260609_121354.db
+2026-06-09 12:15:10,259 | INFO     | ATM System shut down.
+2026-06-09 13:05:22,871 | INFO     | ATM System starting up.
+2026-06-09 13:05:26,058 | INFO     | Database schema initialised.
+2026-06-09 13:06:00,864 | INFO     | User 'Proflonge@67' logged in.
+2026-06-09 13:06:32,164 | INFO     | ATM System shut down.
+2026-06-09 13:10:51,135 | INFO     | ATM System starting up.
+2026-06-09 13:10:51,297 | INFO     | Database schema initialised.
+2026-06-09 13:14:15,497 | INFO     | User 'Proflonge@67' logged in.
+2026-06-09 13:15:19,134 | INFO     | Admin 'admin' logged in.
+2026-06-09 13:15:44,879 | INFO     | ATM System shut down.
